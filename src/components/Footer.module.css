@@ -1,0 +1,92 @@
+.footer {
+  background-color: #01060e;
+  padding: 80px 0 40px;
+  border-top: 1px solid rgba(100, 255, 218, 0.1);
+  margin-top: auto;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 40px;
+  margin-bottom: 60px;
+}
+
+.brand {
+  max-width: 400px;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--color-cyan);
+  margin-bottom: 10px;
+}
+
+.tagline {
+  color: var(--color-lavender);
+  margin-bottom: 24px;
+  font-size: 1.1rem;
+}
+
+.info p {
+  color: rgba(230, 241, 255, 0.7);
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+}
+
+.linksTitle {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  color: var(--color-pearl);
+}
+
+.linksList {
+  list-style: none;
+}
+
+.linksList li {
+  margin-bottom: 12px;
+}
+
+.linksList a {
+  color: rgba(230, 241, 255, 0.7);
+  font-size: 0.95rem;
+}
+
+.linksList a:hover {
+  color: var(--color-cyan);
+}
+
+.disclaimer {
+  padding: 24px;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 8px;
+  margin-bottom: 40px;
+  font-size: 0.85rem;
+  color: rgba(230, 241, 255, 0.5);
+  line-height: 1.6;
+}
+
+.disclaimer p {
+  margin-bottom: 10px;
+}
+
+.disclaimer p:last-child {
+  margin-bottom: 0;
+}
+
+.bottom {
+  text-align: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 24px;
+  font-size: 0.85rem;
+  color: rgba(230, 241, 255, 0.5);
+}
+
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}
